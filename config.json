@@ -1,0 +1,11 @@
+{
+  "targets": [
+    {
+      "name": "Example Product",
+      "url": "https://example.com/product",
+      "selector": ".price",
+      "source": "example.com",
+      "currency": "USD"
+    }
+  ]
+}
